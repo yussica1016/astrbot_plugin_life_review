@@ -309,7 +309,7 @@ class LifeReview(Star):
 
     @filter.command("回顾")
     async def cmd_review(self, event: AstrMessageEvent):
-        """/回顾 [想要什么]  让 AI 做一次回顾，例如：/回顾、/回顾 这一周、/回顾 写成诗"""
+        """/回顾  让 AI 自己决定怎么回顾；想提要求可以在后面加一句（可不加）"""
         if not self._enabled_for(event):
             return
         hint = re.sub(r"^/?回顾\s*", "", event.get_message_str().strip())
