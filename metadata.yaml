@@ -1,0 +1,8 @@
+name: astrbot_plugin_life_review
+display_name: 回顾
+desc: "让 AI 自己回顾你们一起走过的时间：回顾哪段、说什么、写成信/小作文/留言/诗还是别的，都由 AI 决定。不依赖其他插件。设计叶枔枖，编写叶克宝。"
+version: "1.0.0"
+author: "叶枔枖 & 叶克宝"
+repo: "https://github.com/yussica1016/astrbot_plugin_life_review"
+license: "Proprietary"
+astrbot_version: ">=4.18.2"

@@ -1,0 +1,32 @@
+{
+  "target_user": {
+    "description": "只记录、只回顾和这个用户 ID（QQ 号等）的私聊；留空则所有私聊都记录",
+    "type": "string",
+    "default": ""
+  },
+  "tz_offset": {
+    "description": "时区，UTC 偏移小时数（例如 8 表示 UTC+8），用来决定聊天算在哪一天",
+    "type": "float",
+    "default": 8
+  },
+  "inject_hint": {
+    "description": "每次私聊时告诉 AI「你有回顾能力、认识多久了、上次回顾是什么时候」。关掉的话 AI 只在你发 /回顾 时才会回顾",
+    "type": "bool",
+    "default": true
+  },
+  "allow_plugin_data": {
+    "description": "允许 AI 只读查看 data/plugin_data 里别的插件的数据，当作额外素材",
+    "type": "bool",
+    "default": true
+  },
+  "blocked_plugins": {
+    "description": "不许 AI 查看的插件数据文件夹名（比较私密的，比如记账、健康类插件）",
+    "type": "list",
+    "default": []
+  },
+  "max_day_chars": {
+    "description": "AI 读某一天聊天原文时最多给多少字，太长会截断（省 token）",
+    "type": "int",
+    "default": 6000
+  }
+}
